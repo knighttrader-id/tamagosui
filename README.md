@@ -16,10 +16,15 @@ Tamagosui is a virtual pet simulation game built on the Sui blockchain. Players 
    - Let your pet work to earn coins and gain experience
    - Put your pet to sleep to restore energy over time
 3. **Leveling System**: Pets can level up when they accumulate enough experience points
-4. **Accessory System**: 
+4. **Accessory System**:
    - Mint accessories (like cool glasses)
    - Equip accessories on pets
    - Unequip accessories from pets
+5. **PTB Combo Actions**: Execute multiple actions in a single transaction for better efficiency and UX
+   - Morning Routine (Wake + Feed + Play)
+   - Evening Care (Work + Feed + Sleep)
+   - Full Care (Feed + Play + Work + Level Up Check)
+   - Level Up Party (Level Up Check)
 
 ## Technology Stack
 

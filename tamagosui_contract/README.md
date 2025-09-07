@@ -6,6 +6,8 @@ This directory contains the Move smart contract code for the Tamagosui virtual p
 
 The Tamagosui contract implements a virtual pet simulation game where players can adopt pets and interact with them through various actions. The contract handles all game logic on-chain, including pet stats management, accessory system, and leveling mechanics.
 
+This contract is designed to work with PTB (Programmable Transaction Blocks) features in the frontend application, allowing multiple actions to be executed in a single transaction without requiring any modifications to the smart contract code.
+
 ## Modules
 
 ### `tamagosui.move`

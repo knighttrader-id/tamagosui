@@ -74,6 +74,13 @@ src/
 - Equip accessories on pets to change their appearance
 - Unequip accessories from pets
 
+### PTB Combo Actions
+- Execute multiple actions in a single transaction
+- Morning Routine (Wake + Feed + Play)
+- Evening Care (Work + Feed + Sleep)
+- Full Care (Feed + Play + Work + Level Up Check)
+- Level Up Party (Level Up Check)
+
 ### Real-time Updates
 - Sleep stat changes are simulated in real-time on the frontend
 - Button states are dynamically updated based on pet stats and game rules

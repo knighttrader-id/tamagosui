@@ -31,6 +31,7 @@ import {
 import { StatDisplay } from "./components/StatDisplay";
 import { ActionButton } from "./components/ActionButton";
 import { WardrobeManager } from "./components/Wardrobe";
+import { PetComboActions } from "./components/PetComboActions";
 
 import { useMutateCheckAndLevelUp } from "@/hooks/useMutateCheckLevel";
 import { useMutateFeedPet } from "@/hooks/useMutateFeedPet";
@@ -133,7 +134,7 @@ export default function PetComponent({ pet }: PetDashboardProps) {
 
   return (
     <TooltipProvider>
-      <Card className="w-full max-w-sm shadow-hard border-2 border-primary">
+      <Card className="w-full max-w-md shadow-hard border-2 border-primary">
         <CardHeader className="text-center">
           <CardTitle className="text-4xl">{pet.name}</CardTitle>
           <CardDescription className="text-lg">
@@ -269,6 +270,9 @@ export default function PetComponent({ pet }: PetDashboardProps) {
           isAnyActionPending={isAnyActionPending || pet.isSleeping}
         />
       </Card>
+      <div className="pt-6">
+        <PetComboActions petId={pet.id} />
+      </div>
     </TooltipProvider>
   );
 }
